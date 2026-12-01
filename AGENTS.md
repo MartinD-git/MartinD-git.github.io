@@ -16,7 +16,7 @@ This is a static, single-page Astro portfolio with TypeScript and custom CSS, ho
 
 ## Working rules
 
-- Develop on `redesign`. Do not merge into `main` or deploy to production without explicit approval.
+- Develop on `main`. Do not push to `main` or deploy to production without explicit approval.
 - Keep `martin.daigne.com`, the existing CV download URL, and GitHub Pages hosting intact.
 - Keep changes focused and dependencies limited. Use native HTML, CSS, and browser APIs where practical.
 - Do not invent projects, biographical details, achievements, skills, or project years.

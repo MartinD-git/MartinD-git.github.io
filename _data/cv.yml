@@ -54,7 +54,7 @@ cv:
         end_date: 2027-02
         summary: ""
         highlights:
-          - "Developping new and innovative applications of AI in Ophthalmology."
+          - "Research on deep learning and vision foundation models for 3D medical image analysis and computer-assisted ophthalmic surgery"
 
       - company: EPFL, Laboratory of Intelligent Systems (LIS)
         position: Semester Project
@@ -156,9 +156,9 @@ cv:
         summary: "Winner EPFL Space Race 2022. [[link]](https://epflrocketteam.ch/projects/space-race/)"
 
     Skills:
-      - label: Coding Languages
-        details: "Strong experience in Python (PyTorch, Pandas, scikit-learn, ...). Worked on Matlab and knowledge in C/C++ (mostly for Arduino)."
-        name: Coding Languages
+      - label: Programming Languages
+        details: "Strong experience in Python (PyTorch, Pandas, scikit-learn, ...). Experience with MATLAB and knowledge in C/C++ (mostly for Arduino)."
+        name: Programming Languages
 
     Languages:
       - label: French
@@ -177,6 +177,6 @@ cv:
         summary: Fluent
 
       - label: German
-        details: Scholar (Goeth Institut, B1, 2018)
+        details: Scholar (Goethe Institut, B1, 2018)
         name: German
-        summary: Scholar (Goeth Institut, B1, 2018)
+        summary: Scholar (Goethe Institut, B1, 2018)
