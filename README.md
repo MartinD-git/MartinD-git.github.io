@@ -168,19 +168,19 @@ RenderCV may download official Typst packages on the first run. The pinned rende
 
 ## GitHub Pages deployment
 
-Keep development on **`redesign`**. Production is unchanged until the redesign is approved and merged into `main`.
+Keep development on **`main`**. Pushing to `main` builds and publishes the website, including the latest CV. Local edits and builds do not publish.
 
 The **Deploy site** workflow:
 
-1. Builds and checks pushes to `redesign` and `main`, and pull requests into `main`.
+1. Builds and checks pushes to `main` and pull requests into `main`.
 2. Generates the CV, builds Astro, runs the interaction/local-link tests, and uploads `portfolio-preview` as an Actions artifact.
-3. Publishes `dist/` to **`gh-pages` only when the triggering ref is `main` and the event is not a pull request**. Manual dispatch on `redesign` also cannot deploy.
+3. Publishes `dist/` to **`gh-pages` only when the triggering ref is `main` and the event is not a pull request**. Manual dispatch on other branches also cannot deploy.
 
 Keep the repository's existing Pages source: **Deploy from a branch → `gh-pages` → `/ (root)`**. No hosting migration or paid service is required. `public/CNAME` preserves `martin.daigne.com`; `astro.config.mjs` uses that domain with no base path. `public/.nojekyll` preserves Astro's `_astro/` files on Pages. Do not change DNS for this redesign.
 
 The deployment build checks local links and media through `npm test`. The formatting workflow uses the locked dependencies. The optional manual **Axe accessibility testing** workflow builds and scans the static site. CodeQL checks JavaScript and TypeScript. Obsolete theme workflows have been removed.
 
-Do not merge or manually run a production deployment until the redesign is approved.
+Push to `main` or manually run a production deployment only with explicit approval.
 
 ## Verification
 

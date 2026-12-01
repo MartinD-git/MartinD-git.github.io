@@ -2,7 +2,7 @@ name: Prettier code formatter
 
 on:
   push:
-    branches: [main, redesign]
+    branches: [main]
   pull_request:
     branches: [main]
 
